@@ -44,7 +44,7 @@ def get_predict():
     baby_df = pd.DataFrame(baby_data_cleaned)
 
     # load machine learning model
-    with open("model/model.pkl", 'rb') as obj:
+    with open("model.pkl", 'rb') as obj:
         model = pickle.load(obj)
 
     # make prediction
